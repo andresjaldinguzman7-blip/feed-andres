@@ -3,35 +3,35 @@
   "_como_leerlo": "'contexto' trae el último valor de cada serie. 'publicaciones' guarda cada comunicado capturado: 'cifras' es extracción automática y puede fallar, 'texto_crudo' es el texto real. Ante la duda, vale el texto crudo.",
   "_aviso_latencia": "GitHub Actions no dispara con precisión de minuto: puede retrasarse. La captura está abierta 45 minutos desde la hora programada.",
   "generado": {
-    "bolivia": "2026-12-15 09:33:34",
-    "bolivia_hora": "09:33",
-    "utc_iso": "2026-12-15T13:33:34+00:00",
-    "dia_semana": "martes"
+    "bolivia": "2026-12-16 02:01:40",
+    "bolivia_hora": "02:01",
+    "utc_iso": "2026-12-16T06:01:40+00:00",
+    "dia_semana": "miércoles"
   },
   "contexto": {
     "us10y": {
-      "valor": 4.88,
-      "fecha": "2026-12-11",
-      "previo": 4.93,
-      "cambio": -0.05
+      "valor": 4.86,
+      "fecha": "2026-12-14",
+      "previo": 4.88,
+      "cambio": -0.02
     },
     "us2y": {
-      "valor": 4.74,
-      "fecha": "2026-12-11",
-      "previo": 4.78,
-      "cambio": -0.04
+      "valor": 4.72,
+      "fecha": "2026-12-14",
+      "previo": 4.74,
+      "cambio": -0.02
     },
     "us30y": {
-      "valor": 5.26,
-      "fecha": "2026-12-11",
-      "previo": 5.3,
-      "cambio": -0.04
+      "valor": 5.24,
+      "fecha": "2026-12-14",
+      "previo": 5.26,
+      "cambio": -0.02
     },
     "vix": {
-      "valor": 23.25,
-      "fecha": "2026-12-11",
-      "previo": 26.23,
-      "cambio": -2.98
+      "valor": 24.61,
+      "fecha": "2026-12-14",
+      "previo": 23.25,
+      "cambio": 1.36
     },
     "dxy": {
       "valor": 125.1602,
